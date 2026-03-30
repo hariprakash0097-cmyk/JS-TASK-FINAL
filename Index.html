@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="top-nav">
+        <h1>*** Fetch Data & Search ***</h1>
+        
+        <div class="action-bar">
+            <input type="text" id="findItem" placeholder="Search products...">
+            
+            <select id="filterCat">
+                <option value="all">All Categories</option>
+                <option value="electronics">Electronics</option>
+                <option value="jewelery">Jewelery</option>
+                <option value="men's clothing">Men's Clothing</option>
+                <option value="women's clothing">Women's Clothing</option>
+            </select>
+
+            <div class="sort-box">
+                <button onclick="handleSort('low')">Price: Low-High</button>
+                <button onclick="handleSort('high')">Price: High-Low</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="loadScreen">*** Loading ***</div>
+
+    <div id="errorScreen">*** Error loading data ***</div>
+
+    <h1>*** UI Design Grid ***</h1>
+    <div id="mainGrid" class="item-grid"></div>
+
+    <div id="infoPopup" class="modal-overlay">
+        <div class="modal-card">
+            <span class="close-icon" onclick="closeInfo()">&times;</span>
+            <div id="infoBody"></div>
+        </div>
+    </div>
+
+    <script src="style.js"></script>
+</body>
+</html>
